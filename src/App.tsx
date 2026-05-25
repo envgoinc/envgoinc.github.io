@@ -6,18 +6,18 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Index from "./pages/Index";
-import Defence from "./pages/Defence";
-import Transportation from "./pages/Transportation";
-import Recreation from "./pages/Recreation";
-import Technology from "./pages/Technology";
-import About from "./pages/About";
-import News from "./pages/News";
-import NewsArticle from "./pages/NewsArticle";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
-import PrivacyPolicy from "./pages/PrivacyPolicy";
-import TermsOfUse from "./pages/TermsOfUse";
-import Disclaimer from "./pages/Disclaimer";
+// import Defence from "./pages/Defence";
+// import Transportation from "./pages/Transportation";
+// import Recreation from "./pages/Recreation";
+// import Technology from "./pages/Technology";
+// import About from "./pages/About";
+// import News from "./pages/News";
+// import NewsArticle from "./pages/NewsArticle";
+// import Contact from "./pages/Contact";
+// import NotFound from "./pages/NotFound";
+// import PrivacyPolicy from "./pages/PrivacyPolicy";
+// import TermsOfUse from "./pages/TermsOfUse";
+// import Disclaimer from "./pages/Disclaimer";
 
 import PalmBeach from "./data/03_12_26"
 import TorontoBoatShow from "./data/02_11_26";
@@ -39,7 +39,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <HashRouter>
-        <Navbar />
+        {/* <Navbar /> */}
         <ScrollToTop />
 
         <Routes>
@@ -67,7 +67,7 @@ const App = () => (
           <Route path="/news/envgo-ac-studio-program-grant" element={<ACStudio />} />
           <Route path="news/envgo-expands-into-defence-public-safety" element={<DefenceExpansion />} /> */}
 
-          <Route path="*" element={<NotFound />} />
+          {/* <Route path="*" element={<NotFound />} /> */}
         </Routes>
         <Footer />
       </HashRouter>
