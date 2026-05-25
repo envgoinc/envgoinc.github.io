@@ -44,7 +44,7 @@ const App = () => (
 
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/defence" element={<Defence />} />
+          {/* <Route path="/defence" element={<Defence />} />
           <Route path="/transportation" element={<Transportation />} />
           <Route path="/recreation" element={<Recreation />} />
           <Route path="/technology" element={<Technology />} />
@@ -65,7 +65,7 @@ const App = () => (
           <Route path="/news/envgo-joins-mars-discovery-district" element={<MaRS />} />
           <Route path="/news/envgo-secures-sdtc-funding" element={<SDTCFunding />} />
           <Route path="/news/envgo-ac-studio-program-grant" element={<ACStudio />} />
-          <Route path="news/envgo-expands-into-defence-public-safety" element={<DefenceExpansion />} />
+          <Route path="news/envgo-expands-into-defence-public-safety" element={<DefenceExpansion />} /> */}
 
           <Route path="*" element={<NotFound />} />
         </Routes>
