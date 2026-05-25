@@ -44,32 +44,31 @@ const App = () => (
 
         <Routes>
           <Route path="/" element={<Index />} />
-          {/* <Route path="/defence" element={<Defence />} />
-          <Route path="/transportation" element={<Transportation />} />
-          <Route path="/recreation" element={<Recreation />} />
-          <Route path="/technology" element={<Technology />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/news" element={<News />} />
-          <Route path="/news/:slug" element={<NewsArticle />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/terms-of-use" element={<TermsOfUse />} />
-          <Route path="/disclaimer" element={<Disclaimer />} />
-          
-          <Route path="/news/envgo-palm-beach-2026" element={<PalmBeach />} />
-          <Route path="/news/envgo-toronto-boat-show-2026" element={<TorontoBoatShow />} />
-          <Route path="/news/envgo-nv1-toronto-international-boat-show-2026" element={<TIBS2026 />} />
-          <Route path="/news/envgo-raises-2m-seed-round" element={<SeedRound />} />
-          <Route path="/news/envgo-new-electric-boat-nv1" element={<NV1Feature />} />
-          <Route path="/news/envgo-partnership-j-david-weiss-designova" element={<DesignovaPartnership />} />
-          <Route path="/news/envgo-joins-mars-discovery-district" element={<MaRS />} />
-          <Route path="/news/envgo-secures-sdtc-funding" element={<SDTCFunding />} />
-          <Route path="/news/envgo-ac-studio-program-grant" element={<ACStudio />} />
-          <Route path="news/envgo-expands-into-defence-public-safety" element={<DefenceExpansion />} /> */}
+          <Route path="/defence" element={<Index />} />
+
+          <Route path="/transportation" element={<Index />} />
+
+          <Route path="/recreation" element={<Index />} />
+
+          <Route path="/technology" element={<Index />} />
+
+          <Route path="/about" element={<Index />} />
+
+          <Route path="/news" element={<Index />} />
+
+          <Route path="/news/:slug" element={<Index />} />
+
+          <Route path="/contact" element={<Index />} />
+
+          <Route path="/privacy-policy" element={<Index />} />
+
+          <Route path="/terms-of-use" element={<Index />} />
+
+          <Route path="/disclaimer" element={<Index />} />
 
           {/* <Route path="*" element={<NotFound />} /> */}
         </Routes>
-        <Footer />
+        {/* <Footer /> */}
       </HashRouter>
     </TooltipProvider>
   </QueryClientProvider>
